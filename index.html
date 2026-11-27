@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Homie's Food Corner | Cafetería de especialidad y brunch en Elche</title>
+  <meta name="description" content="Homie's Food Corner: café de especialidad, brunch y cocina de mercado en Elche. Tostadas de pan de larga fermentación, bowls de açaí, matcha, golden milk, menú del mediodía, pedidos para recoger, merch y eventos. C. Vicente Antón Selva, 18.">
+  <meta name="keywords" content="cafetería de especialidad Elche, brunch Elche, café de especialidad Elx, desayunos Elche, menú del día Elche, tostas masa madre, bowls açaí Elche, flat white, dirty matcha, golden milk, opciones veganas Elche, matcha Elche, espresso tonic, eventos Elche, Homie's">
+  <meta name="theme-color" content="#000000">
+  <link rel="canonical" href="https://www.homiesfoodcorner.es/">
+  <meta property="og:type" content="restaurant">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Homie's Food Corner">
+  <meta property="og:title" content="Homie's Food Corner | Café de especialidad y brunch en Elche">
+  <meta property="og:description" content="From our heart, food and coffee culture. Pasa, homie: café recién molido, brunch de producto y una barra donde te sientes en casa.">
+  <meta property="og:image" content="img/interior.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preload" href="fonts/geist-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/geist-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/exterior-1920.webp" imagesrcset="img/exterior-1100.webp 1100w, img/exterior-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Homie's Food Corner",
+    "alternateName": "Homie's. Food and Coffee Culture",
+    "slogan": "From our heart, food and coffee culture",
+    "image": ["img/interior.jpg", "img/exterior.jpg"],
+    "url": "https://www.homiesfoodcorner.es/",
+    "telephone": "+34641531117",
+    "servesCuisine": ["Café de especialidad", "Brunch", "Desayunos", "Cocina de mercado"],
+    "priceRange": "€€",
+    "acceptsReservations": "False",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "C. Vicente Antón Selva, 18",
+      "addressLocality": "Elche",
+      "addressRegion": "Alicante",
+      "postalCode": "03203",
+      "addressCountry": "ES"
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "15:30"}
+    ],
+    "amenityFeature": [
+      {"@type": "LocationFeatureSpecification", "name": "Opciones veganas", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Dog friendly", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Terraza", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Wifi gratis", "value": true}
+    ],
+    "sameAs": ["https://www.instagram.com/homies.foodcorner/"]
+  }
+  </script>
+</head>
+<body class="is-loading">
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <!-- ===== Persiana de carga ===== -->
+  <div class="shutter" aria-hidden="true">
+    <div class="shutter__slats"></div>
+    <div class="shutter__center">
+      <img class="shutter__logo" src="img/mark-white.webp" alt="">
+      <p class="shutter__note">Subiendo la persiana<span class="shutter__count">0</span></p>
+    </div>
+    <div class="shutter__handle"></div>
+  </div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" data-theme="dark">
+    <a class="nav__logo" href="#inicio" aria-label="Homie's Food Corner, inicio">
+      <img class="nav__logo-img nav__logo-img--white" src="img/mark-white.webp" alt="Homie's" width="120" height="56">
+      <img class="nav__logo-img nav__logo-img--black" src="img/mark-black.webp" alt="" width="120" height="56">
+    </a>
+    <div class="nav__right">
+      <span class="nav__status" data-open-status>Abierto hoy</span>
+      <a class="btn btn--sm btn--pop nav__cta" href="#recoger">Pedir para recoger</a>
+      <button class="nav__bag" type="button" aria-label="Abrir bolsa de la tienda" data-open-bag>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        <span class="nav__bag-count" data-bag-count>0</span>
+      </button>
+      <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="menu" id="menu" aria-label="Menú principal" aria-hidden="true">
+    <div class="menu__inner">
+      <ul class="menu__list">
+        <li><a href="#inicio" data-menu-link><span>Inicio</span></a></li>
+        <li><a href="#nosotros" data-menu-link><span>Nosotros</span></a></li>
+        <li><a href="#carta" data-menu-link><span>La carta</span></a></li>
+        <li><a href="#recoger" data-menu-link><span>Pedir para recoger</span></a></li>
+        <li><a href="#tienda" data-menu-link><span>Tienda</span></a></li>
+        <li><a href="#eventos" data-menu-link><span>Eventos</span></a></li>
+        <li><a href="#resenas" data-menu-link><span>Reseñas</span></a></li>
+        <li><a href="#visitanos" data-menu-link><span>Visítanos</span></a></li>
+      </ul>
+      <aside class="menu__aside">
+        <p class="menu__tag">Pasa, homie.</p>
+        <address>C. Vicente Antón Selva, 18<br>03203 Elche (Alicante)</address>
+        <p>Lunes a viernes<br>Desayunos 8:30 a 12:30<br>Comidas 13:00 a 15:30</p>
+        <a class="link" href="https://www.instagram.com/homies.foodcorner/" target="_blank" rel="noopener">@homies.foodcorner</a>
+      </aside>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ===== HERO: la visita ===== -->
+    <section class="visit" id="inicio" aria-label="Entra en Homie's">
+      <div class="visit__stage">
+        <div class="visit__layer visit__layer--out">
+          <img src="img/exterior-1920.webp" srcset="img/exterior-1100.webp 1100w, img/exterior-1920.webp 1920w" sizes="100vw" width="1920" height="1338" alt="Fachada de azulejo blanco de Homie's Food Corner en la calle Vicente Antón Selva de Elche" fetchpriority="high">
+        </div>
+        <div class="visit__layer visit__layer--in">
+          <img src="img/interior-1920.webp" srcset="img/interior-1100.webp 1100w, img/interior-1920.webp 1920w" sizes="100vw" width="1920" height="1434" decoding="async" alt="Interior de Homie's: barra de café de especialidad, mesas de madera, hormigón y arte de colores en las paredes">
+        </div>
+        <p class="visit__door-tag" aria-hidden="true">entra por aquí</p>
+
+        <div class="visit__copy visit__copy--out">
+          <p class="visit__where">C. Vicente Antón Selva, 18. Elche</p>
+          <p class="visit__title" data-hero-title>Hay una esquina en Elche que huele a café recién molido.</p>
+          <p class="visit__sub">La puerta está abierta. Desliza y entra.</p>
+        </div>
+
+        <div class="visit__copy visit__copy--in">
+          <p class="visit__big">Pasa, homie.</p>
+          <h1 class="visit__h1">Café de especialidad, brunch de producto y cocina de mercado en el centro de Elche.</h1>
+          <div class="visit__ctas">
+            <a class="btn btn--pop" href="#recoger">Pedir para recoger</a>
+            <a class="btn btn--ghost-light" href="#carta">Ver la carta</a>
+          </div>
+        </div>
+
+        <div class="visit__progress" aria-hidden="true">
+          <span>Calle</span>
+          <span class="visit__bar"><span class="visit__bar-fill"></span></span>
+          <span>Barra</span>
+        </div>
+        <div class="visit__hint" aria-hidden="true">
+          <span class="visit__hint-line"></span>Desliza para entrar
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Specialty coffee</span><i>✺</i><span>Brunch en Elche</span><i>✺</i><span>Pan de larga fermentación</span><i>✺</i><span>Dirty matcha</span><i>✺</i><span>Cocina de mercado</span><i>✺</i><span>Arte en las paredes</span><i>✺</i><span>Eventos</span><i>✺</i>
+        <span>Specialty coffee</span><i>✺</i><span>Brunch en Elche</span><i>✺</i><span>Pan de larga fermentación</span><i>✺</i><span>Dirty matcha</span><i>✺</i><span>Cocina de mercado</span><i>✺</i><span>Arte en las paredes</span><i>✺</i><span>Eventos</span><i>✺</i>
+      </div>
+    </div>
+
+    <!-- ===== Nosotros ===== -->
+    <section class="section tiles" id="nosotros">
+      <div class="wrap about">
+        <div class="about__text">
+          <h2 class="h-display" data-split>From our heart.</h2>
+          <p class="lead" data-reveal>Homie's nació de una idea muy simple: que el café de la mañana puede ser el mejor momento de tu día si alguien lo prepara pensando en ti.</p>
+          <p data-reveal>Café de especialidad de Panamá, Colombia y Brasil, molido al momento. Tostadas sobre pan de trigo y kamut de larga fermentación del obrador Paneko, de aquí, de Elche. Granola y mermelada caseras. Y en las paredes, el arte de gente a la que admiramos. Azulejo blanco, acero negro, madera y una barra donde todo el mundo acaba hablando con todo el mundo.</p>
+          <p data-reveal>Aquí no hay clientes. Hay homies. Y a los homies se les cuida.</p>
+          <div class="about__ctas" data-reveal>
+            <a class="btn btn--dark" href="#carta">Descubre la carta</a>
+            <a class="link" href="#visitanos">Cómo llegar</a>
+          </div>
+        </div>
+        <figure class="about__photo" data-clip>
+          <img src="img/ropa-1-1000.webp" srcset="img/ropa-1-600.webp 600w, img/ropa-1-1000.webp 1000w" sizes="(max-width: 860px) 90vw, 40vw" width="1000" height="1333" decoding="async" alt="La máquina de espresso de Homie's con tazas de cerámica y la gorra Fxck Normal" loading="lazy">
+          <figcaption class="marker">la barra, a las 8:30</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <svg class="pipe" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 14 H1200 M60 14 V80 M330 14 V70 M600 14 V84 M870 14 V66 M1140 14 V78" />
+        </svg>
+        <ul class="wall" aria-label="Lo que encontrarás en Homie's">
+          <li class="wall__tile"><strong>Specialty coffee</strong><span>Panamá, Colombia y Brasil, de 1.450 a 1.700 m</span></li>
+          <li class="wall__tile"><strong>Matcha y golden milk</strong><span>Hot o iced, como te pida el día</span></li>
+          <li class="wall__tile"><strong>Leche a tu gusto</strong><span>Vaca, sin lactosa o avena, sin cargo extra</span></li>
+          <li class="wall__tile"><strong>Veganas y sin gluten</strong><span>Todas las tostadas, en versión vegana</span></li>
+          <li class="wall__tile"><strong>Dog friendly</strong><span>Tu perro también es homie</span></li>
+          <li class="wall__tile"><strong>Terraza</strong><span>Sol de Elche y café en mano</span></li>
+          <li class="wall__tile"><strong>Wifi y enchufes</strong><span>Trae el portátil, quédate un rato</span></li>
+          <li class="wall__tile"><strong>Para llevar</strong><span>Todo lo de la carta, también to go</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Carta (datos de la carta oficial de Homie's) ===== -->
+    <section class="section carta" id="carta">
+      <div class="wrap">
+        <div class="carta__head">
+          <h2 class="h-display" data-split>La carta.</h2>
+          <p class="lead" data-reveal>Pan de larga fermentación, producto de cercanía y café de especialidad. Una carta corta, pensada y hecha con las manos. Elige con calma: aquí nadie tiene prisa.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Secciones de la carta">
+          <button class="tabs__btn is-active" role="tab" aria-selected="true" aria-controls="tab-comer" id="t-comer">Para comer <small>tostadas, bowls y energy balls</small></button>
+          <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-cafe" id="t-cafe" tabindex="-1">Specialty coffee <small>Panamá, Colombia, Brasil</small></button>
+          <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-hotcold" id="t-hotcold" tabindex="-1">Hot &amp; cold <small>matcha, chai, shots</small></button>
+          <button class="tabs__btn" role="tab" aria-selected="false" aria-controls="tab-comida" id="t-comida" tabindex="-1">Mediodía <small>13:00 a 15:30</small></button>
+          <span class="tabs__ink" aria-hidden="true"></span>
+        </div>
+
+        <!-- Para comer -->
+        <div class="panel is-active" id="tab-comer" role="tabpanel" aria-labelledby="t-comer">
+          <div class="bread">
+            <p class="bread__tag marker">El pan importa</p>
+            <p>Servimos las tostadas con <strong>pan de trigo y kamut del obrador Paneko</strong> (Elche), de larga fermentación. Si lo prefieres: <strong>integral de centeno y espelta</strong> o <strong>sin gluten</strong>, del obrador Pa del Cel.</p>
+          </div>
+
+          <div class="menu-block">
+            <div class="menu-block__head">
+              <h3 class="h-mid">Tostadas Homies</h3>
+              <p>Todas las podemos hacer veganas.</p>
+            </div>
+            <div class="toasts">
+              <ul class="mlist">
+                <li class="mitem"><div class="mitem__row"><h4>Hummus remolacha</h4><span class="mitem__dots"></span><b>6,50 €</b></div><p>Hummus de remolacha, queso halloumi (pasteurizado), tahini con miel y lima rallada.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Pistacho &amp; fresas</h4><span class="mitem__dots"></span><b>6,50 €</b></div><p>Aguacate, queso fresco de cabra (pasteurizado), crema de pistacho 100 %, fresas y menta.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Salmón y majado</h4><span class="mitem__dots"></span><b>6,50 €</b></div><p>Salmón con tomate rallado y majado de cúrcuma, eneldo y jengibre.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Salvia &amp; mazorca</h4><span class="mitem__dots"></span><b>3,90 €</b></div><p>Mantequilla infusionada en salvia y mazorca braseada.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Six pack</h4><span class="mitem__dots"></span><b>3,90 €</b></div><p>Onzas fundidas de chocolate 85 %, aceite de oliva y sal en escamas. Sí, de desayuno.</p></li>
+              </ul>
+              <div class="toasts__photos">
+                <figure class="mphoto"><img src="img/comida-0-1000.webp" srcset="img/comida-0-600.webp 600w, img/comida-0-1000.webp 1000w" sizes="(max-width: 860px) 90vw, 40vw" width="1000" height="1493" decoding="async" alt="Tostadas Salmón y majado y Salvia &amp; mazorca de Homie's" loading="lazy"><figcaption>Salmón y majado + Salvia &amp; mazorca</figcaption></figure>
+                <figure class="mphoto"><img src="img/comida-4-1000.webp" srcset="img/comida-4-600.webp 600w, img/comida-4-1000.webp 1000w" sizes="(max-width: 860px) 90vw, 40vw" width="1000" height="1504" decoding="async" alt="Tostada Pistacho &amp; fresas con aguacate y queso fresco" loading="lazy"><figcaption>Pistacho &amp; fresas</figcaption></figure>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-grid">
+            <div class="menu-block">
+              <div class="menu-block__head">
+                <h3 class="h-mid">Tostadas clásicas</h3>
+                <p>Tostada de pan con aceite de oliva virgen extra: <b>1,40 €</b></p>
+              </div>
+              <p class="menu-block__hint">Añádele lo que te pida el cuerpo:</p>
+              <ul class="chips">
+                <li>Tomate rallado <b>+0,60</b></li><li>Mantequilla <b>+0,60</b></li><li>Mermelada casera <b>+0,90</b></li>
+                <li>Aguacate <b>+2</b></li><li>Queso viejo de oveja Flor de Esgueva <b>+2</b></li><li>Queso fresco de cabra <b>+2</b></li>
+                <li>Atún <b>+2</b></li><li>Jamón serrano <b>+2</b></li><li>Huevo revuelto <b>+2</b></li><li>Tofu a la plancha marinado en soja <b>+2</b></li>
+              </ul>
+              <figure class="mphoto mphoto--wide"><img src="img/comida-1-1000.webp" srcset="img/comida-1-600.webp 600w, img/comida-1-1000.webp 1000w" sizes="(max-width: 860px) 90vw, 40vw" width="1000" height="1328" decoding="async" alt="Tostada clásica con tomate, aguacate y huevo revuelto" loading="lazy"><figcaption>Clásica con tomate, aguacate y huevo revuelto</figcaption></figure>
+            </div>
+
+            <div class="menu-block">
+              <div class="menu-block__head">
+                <h3 class="h-mid">Bowls</h3>
+                <p>Sin gluten. Pequeño <b>4,90 €</b> o grande <b>7,90 €</b></p>
+              </div>
+              <ol class="build">
+                <li><span>Elige la base</span>Pulpa de açaí ecológico, yogur griego, matcha yogurt o coco.</li>
+                <li><span>Va con</span>Granola casera vegana y sin gluten, lascas de coco y fruta fresca: fresas, arándanos y plátano.</li>
+                <li><span>Elige crema 100 %</span>Avellana, anacardo, cacahuete, almendra, tahini o pistacho (+1,20 €).</li>
+              </ol>
+
+              <div class="menu-block__head menu-block__head--sub">
+                <h3 class="h-mid">Energy balls</h3>
+              </div>
+              <ul class="mlist">
+                <li class="mitem"><div class="mitem__row"><h4>Pella canaria</h4><span class="mitem__dots"></span><b>1,50 €</b></div><p>Masa compacta de gofio (maíz tostado tradicional de Canarias), plátano y lima rallada. Energía de la buena para media mañana.</p></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Specialty coffee -->
+        <div class="panel" id="tab-cafe" role="tabpanel" aria-labelledby="t-cafe" hidden>
+          <div class="coffee-head">
+            <p class="bread__tag marker">Specialty coffee!</p>
+            <p>Origen: <strong>Panamá, Colombia y Brasil</strong>, cultivado entre 1.450 y 1.700 m de altura. Leche de vaca, sin lactosa o de avena, <strong>sin cargo extra</strong>.</p>
+          </div>
+          <ul class="mlist mlist--cols">
+            <li class="mitem"><div class="mitem__row"><h4>Espresso</h4><span class="mitem__dots"></span><b>1,60 €</b></div><p>30 ml.</p></li>
+            <li class="mitem"><div class="mitem__row"><h4>Ristretto</h4><span class="mitem__dots"></span><b>1,60 €</b></div><p>20 ml.</p></li>
+            <li class="mitem"><div class="mitem__row"><h4>Espresso doble</h4><span class="mitem__dots"></span><b>2,10 €</b></div><p>60 ml.</p></li>
+            <li class="mitem"><div class="mitem__row"><h4>Cortado</h4><span class="mitem__dots"></span><b>1,90 €</b></div></li>
+            <li class="mitem"><div class="mitem__row"><h4>Café con leche</h4><span class="mitem__dots"></span><b>2,50 €</b></div></li>
+            <li class="mitem"><div class="mitem__row"><h4>Leche manchada</h4><span class="mitem__dots"></span><b>2,50 €</b></div></li>
+            <li class="mitem"><div class="mitem__row"><h4>Flat white</h4><span class="mitem__dots"></span><b>3,00 €</b></div><p>Doble shot.</p></li>
+            <li class="mitem"><div class="mitem__row"><h4>Americano</h4><span class="mitem__dots"></span><b>2,10 €</b></div><p>Doble shot.</p></li>
+            <li class="mitem"><div class="mitem__row"><h4>Mocaccino</h4><span class="mitem__dots"></span><b>3,00 €</b></div><p>Con onza de chocolate 85 % y cacao en polvo.</p></li>
+          </ul>
+        </div>
+
+        <!-- Hot & cold -->
+        <div class="panel" id="tab-hotcold" role="tabpanel" aria-labelledby="t-hotcold" hidden>
+          <div class="hc">
+            <div>
+              <h3 class="h-mid">Hot!</h3>
+              <ul class="mlist">
+                <li class="mitem"><div class="mitem__row"><h4>Matcha latte</h4><span class="mitem__dots"></span><b>3,20 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Dirty matcha latte</h4><span class="mitem__dots"></span><b>3,90 €</b></div><p>Matcha latte con un shot de café de 30 ml.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Golden milk</h4><span class="mitem__dots"></span><b>3,20 €</b></div><p>Cúrcuma, pimienta, canela y jengibre.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Pink milk</h4><span class="mitem__dots"></span><b>3,20 €</b></div><p>Remolacha y canela.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Chai latte</h4><span class="mitem__dots"></span><b>3,20 €</b></div><p>Ecológico, a granel y sin azúcar.</p></li>
+                <li class="mitem"><div class="mitem__row"><h4>Cacao latte 85 %</h4><span class="mitem__dots"></span><b>2,50 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Té verde</h4><span class="mitem__dots"></span><b>2,20 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Té negro</h4><span class="mitem__dots"></span><b>2,20 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Infusión antiinflamatoria</h4><span class="mitem__dots"></span><b>2,20 €</b></div><p>Hinojo, manzanilla, anís, naranja, hierbabuena y regaliz.</p></li>
+              </ul>
+            </div>
+            <div>
+              <h3 class="h-mid">Cold!</h3>
+              <ul class="mlist">
+                <li class="mitem"><div class="mitem__row"><h4>Iced latte</h4><span class="mitem__dots"></span><b>3,50 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Iced americano</h4><span class="mitem__dots"></span><b>2,60 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Iced matcha latte</h4><span class="mitem__dots"></span><b>3,80 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Iced dirty matcha</h4><span class="mitem__dots"></span><b>4,50 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Iced chai latte</h4><span class="mitem__dots"></span><b>3,80 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Kombucha</h4><span class="mitem__dots"></span><b>3,50 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Agua o Vichy</h4><span class="mitem__dots"></span><b>2,00 €</b></div></li>
+              </ul>
+              <h3 class="h-mid hc__sub">Vitamin shots</h3>
+              <ul class="mlist">
+                <li class="mitem"><div class="mitem__row"><h4>Zumo de naranja de la terreta</h4><span class="mitem__dots"></span><b>2,00 €</b></div></li>
+                <li class="mitem"><div class="mitem__row"><h4>Vitamin shot</h4><span class="mitem__dots"></span><b>2,00 €</b></div><p>89 ml de zanahoria, limón, cúrcuma, jengibre y pimienta.</p></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mediodía -->
+        <div class="panel" id="tab-comida" role="tabpanel" aria-labelledby="t-comida" hidden>
+          <div class="lunch">
+            <div class="lunch__video">
+              <video src="video/cocina.mp4" poster="img/cocina-poster.webp" muted loop playsinline preload="none" aria-label="Vídeo de la cocina de Homie's preparando el menú del mediodía"></video>
+            </div>
+            <div class="lunch__text">
+              <h3 class="h-mid">Al mediodía, la cocina se pone seria.</h3>
+              <p>De lunes a viernes, de 13:00 a 15:30. Platos llenos de tradición, de aquí y de allá, cocinados desde cero con producto de mercado. Así sonó una de nuestras semanas:</p>
+              <ol class="courses">
+                <li><span>Primero</span>Aguacate a la llama con salsa huancaína, galleta salada, queso fresco y pico de gallo.</li>
+                <li><span>Segundo</span>Cerdo marinado en achiote y naranja, con arroz, cilantro, cebolla encurtida y plátano macho frito.</li>
+              </ol>
+              <p class="note">El menú cambia según mercado. Lo anunciamos cada semana en <a class="link" href="https://www.instagram.com/homies.foodcorner/" target="_blank" rel="noopener">Instagram</a>.</p>
+              <a class="btn btn--dark" href="#recoger" data-add-item="menu-dia">Reservar menú para recoger</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Carrusel 3D ===== -->
+    <section class="section gallery" id="galeria" aria-label="Galería de Homie's">
+      <div class="wrap gallery__head">
+        <h2 class="h-display h-display--light" data-split>Lo que pasa en el pase.</h2>
+        <p class="lead lead--light" data-reveal>Platos que salen de cocina con nombre propio, una barra que no para y una esquina que ya es de todos.</p>
+      </div>
+      <div class="carousel" data-carousel>
+        <div class="carousel__ring">
+          <figure class="carousel__card"><img src="img/comida-3-1000.webp" srcset="img/comida-3-600.webp 600w, img/comida-3-1000.webp 1000w" sizes="300px" width="1000" height="1333" decoding="async" alt="Tosta de calabaza asada y granada" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/interior-1920.webp" srcset="img/interior-1100.webp 1100w, img/interior-1920.webp 1920w" sizes="300px" width="1920" height="1434" decoding="async" alt="Sala de Homie's con mesas de madera" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/comida-2-1000.webp" srcset="img/comida-2-600.webp 600w, img/comida-2-1000.webp 1000w" sizes="300px" width="1000" height="1333" decoding="async" alt="Cinnamon rolls caseros" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/ropa-3-1000.webp" srcset="img/ropa-3-600.webp 600w, img/ropa-3-1000.webp 1000w" sizes="300px" width="1000" height="1333" decoding="async" alt="Camisetas Homie's colgadas en la tienda" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/comida-1-1000.webp" srcset="img/comida-1-600.webp 600w, img/comida-1-1000.webp 1000w" sizes="300px" width="1000" height="1328" decoding="async" alt="Huevos revueltos sobre tosta" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/exterior-1920.webp" srcset="img/exterior-1100.webp 1100w, img/exterior-1920.webp 1920w" sizes="300px" width="1920" height="1338" decoding="async" alt="Fachada de Homie's en Elche" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/comida-4-1000.webp" srcset="img/comida-4-600.webp 600w, img/comida-4-1000.webp 1000w" sizes="300px" width="1000" height="1504" decoding="async" alt="Tosta de aguacate con fresas" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/ropa-1-1000.webp" srcset="img/ropa-1-600.webp 600w, img/ropa-1-1000.webp 1000w" sizes="300px" width="1000" height="1333" decoding="async" alt="Barra de café con tazas" loading="lazy"></figure>
+          <figure class="carousel__card"><img src="img/comida-0-1000.webp" srcset="img/comida-0-600.webp 600w, img/comida-0-1000.webp 1000w" sizes="300px" width="1000" height="1493" decoding="async" alt="Tostas de salmón y maíz" loading="lazy"></figure>
+        </div>
+      </div>
+      <div class="carousel__controls">
+        <button class="round-btn" type="button" data-carousel-prev aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button class="round-btn" type="button" data-carousel-next aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+      </div>
+    </section>
+
+    <!-- ===== Pedir para recoger ===== -->
+    <section class="section tiles pickup" id="recoger">
+      <div class="wrap">
+        <div class="pickup__head">
+          <h2 class="h-display" data-split>Pídelo ahora. Recógelo recién hecho.</h2>
+          <p class="lead" data-reveal>Sin colas, sin esperas. Tú eliges, nosotros cantamos «¡oído!» y cuando llegues tu pedido te está esperando en la barra.</p>
+          <ol class="steps" data-reveal>
+            <li><b>1</b>Elige lo que te apetece</li>
+            <li><b>2</b>Dinos a qué hora pasas</li>
+            <li><b>3</b>Recoge y paga en la barra</li>
+          </ol>
+        </div>
+
+        <div class="pickup__grid">
+          <div class="order" data-order-list></div>
+
+          <aside class="ticket" aria-live="polite">
+            <div class="ticket__paper">
+              <div class="ticket__top">
+                <img src="img/mark-black.webp" alt="" width="90">
+                <span class="ticket__no">Comanda <b data-ticket-no>#0000</b></span>
+              </div>
+              <ul class="ticket__lines" data-ticket-lines>
+                <li class="ticket__empty">Tu comanda está vacía. Añade algo rico de la lista.</li>
+              </ul>
+              <span class="ticket__stamp" aria-hidden="true">¡Oído!</span>
+              <form class="form" data-pickup-form novalidate>
+                <label>Nombre<input name="nombre" required autocomplete="given-name" placeholder="¿Cómo te llamamos?"></label>
+                <label>Teléfono<input name="telefono" required type="tel" autocomplete="tel" placeholder="600 000 000"></label>
+                <label>Hora de recogida<select name="hora" required data-slots></select></label>
+                <label>Notas<textarea name="notas" rows="2" placeholder="Sin gluten, leche de avena, sin cebolla…"></textarea></label>
+                <p class="form__error" data-pickup-error role="alert"></p>
+                <button class="btn btn--dark btn--full" type="submit">Enviar pedido por WhatsApp</button>
+                <p class="form__help">Te confirmamos el pedido y el total por WhatsApp. Pagas al recoger.</p>
+              </form>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Tienda ===== -->
+    <section class="section shop" id="tienda">
+      <div class="wrap">
+        <div class="shop__head">
+          <h2 class="h-display" data-split>Lleva el corner puesto.</h2>
+          <p class="lead" data-reveal>Prendas bordadas con nuestra firma, para los que ya no vienen a Homie's: vuelven. Resérvalas online y recógelas con tu café.</p>
+        </div>
+        <div class="products" data-products></div>
+        <p class="marker shop__note">Fxck normal, we want magic.</p>
+      </div>
+    </section>
+
+    <!-- ===== Eventos ===== -->
+    <section class="section events" id="eventos">
+      <div class="events__art" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="blob blob--4"></span>
+        <span class="blob blob--5"></span>
+      </div>
+      <div class="wrap events__inner">
+        <div class="events__head">
+          <h2 class="h-display h-display--light" data-split>Cuando bajamos la persiana, empieza otra historia.</h2>
+          <p class="lead lead--light" data-reveal>Exposiciones, catas, cumpleaños, presentaciones de marca, brunch privados. Tú pones el motivo; nosotros ponemos la comida, el café y el ambiente que hace que la gente se quede.</p>
+        </div>
+
+        <ul class="event-types">
+          <li class="event-type" style="--c:#F2F1EE"><h3>Arte en las paredes</h3><p>Nuestras paredes son una galería viva. Inauguraciones, expos y artistas locales con café en la mano.</p></li>
+          <li class="event-type" style="--c:#D9D6D0"><h3>Eventos privados</h3><p>Cumpleaños, despedidas, aniversarios. Cerramos el corner para ti y lo convertimos en tu casa.</p></li>
+          <li class="event-type" style="--c:#BDB9B2"><h3>Catas y talleres de café</h3><p>Orígenes, métodos de filtro, latte art. Para curiosos y para frikis del café.</p></li>
+          <li class="event-type" style="--c:#A3A098"><h3>Brunch para empresas</h3><p>Desayunos de equipo, presentaciones o catering de brunch que se recuerda más que la reunión.</p></li>
+          <li class="event-type" style="--c:#8E8A83"><h3>Pop-ups y colaboraciones</h3><p>Marcas, chefs invitados, lanzamientos. Si tiene alma, aquí tiene sitio.</p></li>
+        </ul>
+
+        <form class="event-form form" data-event-form novalidate>
+          <h3 class="h-mid">Cuéntanos tu plan</h3>
+          <div class="event-form__grid">
+            <label>Tipo de evento
+              <select name="tipo" required>
+                <option value="">Elige uno</option>
+                <option>Exposición de arte</option>
+                <option>Evento privado</option>
+                <option>Cata o taller de café</option>
+                <option>Brunch para empresas</option>
+                <option>Pop-up o colaboración</option>
+                <option>Otro</option>
+              </select>
+            </label>
+            <label>Fecha aproximada<input name="fecha" type="date" required></label>
+            <label>Personas<input name="personas" type="number" min="1" max="200" inputmode="numeric" placeholder="20" required></label>
+            <label>Nombre<input name="nombre" required autocomplete="name" placeholder="Tu nombre"></label>
+            <label class="span-2">Cuéntanos un poco más<textarea name="mensaje" rows="3" placeholder="La idea, el ambiente, lo que no puede faltar…"></textarea></label>
+          </div>
+          <p class="form__error" data-event-error role="alert"></p>
+          <button class="btn btn--dark" type="submit">Enviar mi plan por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== Reseñas ===== -->
+    <section class="section tiles reviews" id="resenas">
+      <div class="wrap">
+        <div class="reviews__head">
+          <h2 class="h-display" data-split>Lo que se dice en la barra.</h2>
+          <div class="rating" data-rating>
+            <p class="rating__num"><span data-rating-num>4,9</span><small>/5</small></p>
+            <div class="rating__stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="rating__meta"><span data-rating-count>217</span> reseñas en Google. El mejor marketing de Homie's siempre ha sido el boca a boca de los homies.</p>
+          </div>
+        </div>
+
+        <ul class="press">
+          <li data-reveal>
+            <strong>European Coffee Trip</strong>
+            <span>Incluidos en su guía de cafeterías de especialidad de Elx.</span>
+          </li>
+          <li data-reveal>
+            <strong>Salir a Comer Bien en Elche</strong>
+            <span>Entre sus cafeterías especiales de reciente apertura en Elche.</span>
+          </li>
+        </ul>
+
+      </div>
+      <div class="pass" data-pass>
+        <div class="pass__rail" aria-hidden="true"></div>
+        <div class="pass__track" data-reviews role="list" aria-label="Reseñas de clientes en Google"></div>
+      </div>
+      <p class="pass__hint wrap" aria-hidden="true">Las comandas corren por el pase →</p>
+    </section>
+
+    <!-- ===== CTA final ===== -->
+    <section class="final-cta">
+      <div class="wrap final-cta__grid">
+        <div>
+          <p class="final-cta__title" data-split>Tu sitio en la barra te está esperando.</p>
+          <div class="final-cta__btns" data-reveal>
+            <a class="btn btn--dark" href="#recoger">Pedir para recoger</a>
+            <a class="btn btn--line" href="#visitanos">Cómo llegar</a>
+          </div>
+        </div>
+        <figure class="polaroid" data-polaroid>
+          <img src="img/interior-1920.webp" srcset="img/interior-1100.webp 1100w, img/interior-1920.webp 1920w" sizes="(max-width: 860px) 90vw, 40vw" width="1920" height="1434" decoding="async" alt="La sala de Homie's con luz de mañana" loading="lazy">
+          <figcaption>Best homie's!</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Visítanos ===== -->
+    <section class="section visit-info" id="visitanos">
+      <div class="wrap visit-info__grid">
+        <div>
+          <h2 class="h-display" data-split>Visítanos.</h2>
+          <address class="visit-info__addr" data-reveal>
+            C. Vicente Antón Selva, 18<br>03203 Elche (Alicante)
+          </address>
+          <dl class="hours" data-reveal>
+            <div><dt>Desayunos</dt><dd>Lunes a viernes, 8:30 a 12:30</dd></div>
+            <div><dt>Comidas</dt><dd>Lunes a viernes, 13:00 a 15:30</dd></div>
+            <div><dt>Fin de semana</dt><dd>Cerrado (salvo eventos)</dd></div>
+          </dl>
+          <div class="visit-info__btns" data-reveal>
+            <a class="btn btn--dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=C.+Vicente+Ant%C3%B3n+Selva+18,+03203+Elche" target="_blank" rel="noopener">Cómo llegar</a>
+            <a class="btn btn--line" href="tel:+34641531117">Llamar</a>
+            <a class="btn btn--line" href="https://www.instagram.com/homies.foodcorner/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+        <div class="map" data-clip>
+          <iframe title="Mapa de Homie's Food Corner en Elche" src="https://maps.google.com/maps?q=C.%20Vicente%20Ant%C3%B3n%20Selva%2018%2C%2003203%20Elche&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <img class="footer__logo" src="img/logo-white.webp" alt="Homie's. From our heart, food and coffee culture" loading="lazy" width="360">
+      <nav class="footer__nav" aria-label="Pie de página">
+        <a class="link" href="#carta">La carta</a>
+        <a class="link" href="#recoger">Pedir para recoger</a>
+        <a class="link" href="#tienda">Tienda</a>
+        <a class="link" href="#eventos">Eventos</a>
+        <a class="link" href="#resenas">Reseñas</a>
+        <a class="link" href="https://www.instagram.com/homies.foodcorner/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p class="footer__legal">© 2026 Homie's Food Corner. Cafetería de especialidad y brunch en Elche.</p>
+    </div>
+  </footer>
+
+  <!-- ===== Bolsa de la tienda ===== -->
+  <div class="bag" aria-hidden="true" data-bag>
+    <div class="bag__backdrop" data-close-bag></div>
+    <aside class="bag__panel" role="dialog" aria-modal="true" aria-label="Tu bolsa">
+      <div class="bag__head">
+        <p class="h-mid">Tu bolsa</p>
+        <button class="round-btn round-btn--sm" type="button" data-close-bag aria-label="Cerrar bolsa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2"/></svg></button>
+      </div>
+      <ul class="bag__items" data-bag-items></ul>
+      <div class="bag__foot">
+        <p class="bag__total">Total <b data-bag-total>0 €</b></p>
+        <button class="btn btn--dark btn--full" type="button" data-bag-checkout>Reservar y recoger en Homie's</button>
+        <p class="form__help">Te confirmamos disponibilidad por WhatsApp. Pagas en el local al recoger.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/SplitText.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
